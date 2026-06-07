@@ -1,0 +1,15 @@
+2026-06-07 16:54:11.633 INFO  [kea-dhcp4.hosts/2741.3069828752] HOSTS_BACKENDS_REGISTERED the following host backend types are available: 
+2026-06-07 16:54:11.633 WARN  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_MT_DISABLED_QUEUE_CONTROL disabling dhcp queue control when multi-threading is enabled.
+2026-06-07 16:54:11.633 WARN  [kea-dhcp4.dhcp4/2741.3069828752] DHCP4_RESERVATIONS_LOOKUP_FIRST_ENABLED Multi-threading is enabled and host reservations lookup is always performed first.
+2026-06-07 16:54:11.633 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_CFGMGR_NEW_SUBNET4 a new subnet has been added to configuration: 192.168.1.0/24 with params: valid-lifetime=43200
+2026-06-07 16:54:11.634 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_CFGMGR_SOCKET_TYPE_SELECT using socket type raw
+2026-06-07 16:54:11.634 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_CFGMGR_ADD_IFACE listening on interface br-lan
+2026-06-07 16:54:11.634 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_CFGMGR_SOCKET_TYPE_DEFAULT "dhcp-socket-type" not specified , using default socket type raw
+2026-06-07 16:54:11.634 INFO  [kea-dhcp4.dhcp4/2741.3069828752] DHCP4_CONFIG_COMPLETE DHCPv4 server has completed configuration: added IPv4 subnets: 1; DDNS: disabled
+2026-06-07 16:54:11.635 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_MEMFILE_DB opening memory file lease database: name=/var/lib/kea/kea-leases4.csv persist=true type=memfile universe=4
+2026-06-07 16:54:11.635 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_MEMFILE_LEASE_FILE_LOAD loading leases from file /var/lib/kea/kea-leases4.csv
+2026-06-07 16:54:11.635 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_MEMFILE_EXTRACT_EXTENDED_INFO4 extracting extended info saw 0 leases, extended info sanity checks modified 0 / updated 0 leases and 0 leases have relay or remote id
+2026-06-07 16:54:11.635 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_MEMFILE_LFC_SETUP setting up the Lease File Cleanup interval to 3600 sec
+2026-06-07 16:54:11.666 INFO  [kea-dhcp4.dhcpsrv/2741.3069828752] DHCPSRV_CFGMGR_USE_ALLOCATOR using the iterative allocator for V4 leases in subnet 192.168.1.0/24
+2026-06-07 16:54:11.666 WARN  [kea-dhcp4.dhcp4/2741.3069828752] DHCP4_MULTI_THREADING_INFO enabled: yes, number of threads: 1, queue size: 64
+2026-06-07 16:54:11.666 INFO  [kea-dhcp4.dhcp4/2741.3069828752] DHCP4_STARTED Kea DHCPv4 server version 2.6.4 started

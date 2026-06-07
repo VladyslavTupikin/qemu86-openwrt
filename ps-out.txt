@@ -1,0 +1,4 @@
+root      2466  0.0  0.8   1172   944 ?        S    16:40   0:00 udhcpc -p /var/run/udhcpc-eth1.pid -s /lib/netifd/dhcp.script -f -t 0 -i eth1 -x hostname:OpenWrt -C -R -O 121
+root      2568  0.0  0.6    916   760 ?        S    16:40   0:00 odhcp6c -s /lib/netifd/dhcpv6.script -P0 -t120 eth1
+root      2666  0.0 14.0  18860 16056 tty1     Sl   16:41   0:00 //usr/sbin/kea-dhcp4 -c /etc/kea/kea-dhcp4.conf
+root      2675  0.0  0.6   1172   800 tty1     S+   16:42   0:00 grep dhcp
